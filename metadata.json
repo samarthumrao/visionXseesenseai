@@ -1,0 +1,8 @@
+{
+  "name": "See-Sense AI",
+  "description": "A real-time smart vision assistant for visually impaired individuals powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
